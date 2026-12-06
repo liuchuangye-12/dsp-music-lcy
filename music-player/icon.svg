@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Whale maid music player">
+  <defs>
+    <linearGradient id="mpBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101a33"/>
+      <stop offset="0.55" stop-color="#1b2c52"/>
+      <stop offset="1" stop-color="#33558f"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#mpBg)"/>
+
+  <!-- hair back -->
+  <circle cx="32" cy="31" r="17" fill="#35489c"/>
+  <!-- whale-fin ears -->
+  <path d="M17 33C11 30 8 35 12 40c3 4 7 1 8-4z" fill="#232f66"/>
+  <path d="M47 33c6-3 9 2 5 7-3 4-7 1-8-4z" fill="#232f66"/>
+  <!-- bow -->
+  <path d="M50 26l-5-3v6z" fill="#8fd0f5"/>
+  <path d="M50 26l5-3v6z" fill="#8fd0f5"/>
+  <circle cx="50" cy="26" r="1.3" fill="#5fb4e8"/>
+
+  <!-- face -->
+  <circle cx="32" cy="34" r="15.5" fill="#ffe9dd"/>
+  <!-- lace headdress -->
+  <path d="M16 24c2-9 8-14 16-14s14 5 16 14l-4 1c-2-7-6-10-12-10s-10 3-12 10z" fill="#f7faff"/>
+  <circle cx="20" cy="21" r="1.7" fill="#f7faff"/>
+  <circle cx="26" cy="16.5" r="1.8" fill="#f7faff"/>
+  <circle cx="32" cy="15" r="1.9" fill="#f7faff"/>
+  <circle cx="38" cy="16.5" r="1.8" fill="#f7faff"/>
+  <circle cx="44" cy="21" r="1.7" fill="#f7faff"/>
+
+  <!-- bangs -->
+  <path d="M17 34c1-12 7-18 15-18s14 6 15 18c-3-7-7-10-12-9-3-4-7-3-10 1-3 2-6 4-8 8z" fill="#35489c"/>
+  <!-- eyes -->
+  <ellipse cx="26" cy="36" rx="3" ry="3.6" fill="#2f5aa8"/>
+  <ellipse cx="38" cy="36" rx="3" ry="3.6" fill="#2f5aa8"/>
+  <ellipse cx="26" cy="36.6" rx="1.4" ry="1.8" fill="#16305c"/>
+  <ellipse cx="38" cy="36.6" rx="1.4" ry="1.8" fill="#16305c"/>
+  <circle cx="27" cy="34.6" r="1" fill="#ffffff"/>
+  <circle cx="39" cy="34.6" r="1" fill="#ffffff"/>
+  <!-- blush -->
+  <ellipse cx="20.5" cy="40" rx="2.6" ry="1.4" fill="#ffb3c1" opacity="0.55"/>
+  <ellipse cx="43.5" cy="40" rx="2.6" ry="1.4" fill="#ffb3c1" opacity="0.55"/>
+  <!-- mouth -->
+  <path d="M30 42.5q2 1.6 4 0" stroke="#b4685c" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+
+  <!-- collar + ribbon -->
+  <path d="M17 60c0-7 7-11 15-11s15 4 15 11z" fill="#1f2c55"/>
+  <path d="M23 54c2-5 6-8 9-8s7 3 9 8z" fill="#f7faff"/>
+  <path d="M32 50l-4-2v4z" fill="#101a33"/>
+  <path d="M32 50l4-2v4z" fill="#101a33"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Whale-girl music player",
+    "description": "A draggable whale-maid player (navy dress, lace headdress, whale-fin ears) with an immersive cover header, cover colour tint and swipe to skip: free music, eight charts, Bilibili's official player (in-panel, floating desktop window, or audio only), local files, queue and lyrics.",
+    "detail": "docs/DETAIL.md"
+  }
+}
